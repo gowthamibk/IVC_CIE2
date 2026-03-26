@@ -1,8 +1,13 @@
+
+
+
+
+
 #include <stdio.h>
 #include <string.h>
 
 int main() {
-    char str[100];
+    char str[100];   // ✅ fixed
     int i, len, flag = 0;
 
     printf("Enter a string: ");
